@@ -1,0 +1,17 @@
+{
+  "Id": "rescue_01",
+  "TitlePattern": "{verb} {target} from {location}",
+  "Verbs": [ {"Value": "rescue"}, {"Value": "free"}, {"Value": "liberate"} ],
+  "Objectives": [
+    {
+      "Type": "rescue",
+      "Targets": [ {"Value": "captured villager"}, {"Value": "guild scout"} ],
+      "Locations": [ {"Value": "bandit camp"}, {"Value": "shadow keep"} ],
+      "MinCount": 1,
+      "MaxCount": 2
+    }
+  ],
+  "Rewards": [ {"Value": "75 {currency}"}, {"Value": "reputation with Guild of Lanterns"} ],
+  "DialogueStyle": "noble",
+  "Weight": 2
+}

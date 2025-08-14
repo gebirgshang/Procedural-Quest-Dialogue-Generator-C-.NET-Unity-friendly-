@@ -1,0 +1,17 @@
+{
+  "Id": "bounty_01",
+  "TitlePattern": "{verb} the {target} near {location}",
+  "Verbs": [ {"Value": "hunt"}, {"Value": "eliminate"}, {"Value": "track down"} ],
+  "Objectives": [
+    {
+      "Type": "bounty",
+      "Targets": [ {"Value": "bog wraith"}, {"Value": "alpha direwolf"}, {"Value": "bandit ringleader"} ],
+      "Locations": [ {"Value": "Ravenwood"}, {"Value": "the Northern Marsh"}, {"Value": "Whispering Hills"} ],
+      "MinCount": 1,
+      "MaxCount": 1
+    }
+  ],
+  "Rewards": [ {"Value": "110 {currency}"}, {"Value": "unique trinket"} ],
+  "DialogueStyle": "default",
+  "Weight": 1
+}

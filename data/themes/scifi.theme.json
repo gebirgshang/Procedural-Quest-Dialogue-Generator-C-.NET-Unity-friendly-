@@ -1,0 +1,57 @@
+{
+  "Id": "scifi",
+  "Name": "Hard Sci\u2011Fi",
+  "NpcNames": [
+    {
+      "Value": "Dr. Kepler"
+    },
+    {
+      "Value": "Cmdr. Ishikawa"
+    },
+    {
+      "Value": "Unit-49"
+    }
+  ],
+  "TownNames": [
+    {
+      "Value": "Orbital Station Helios"
+    },
+    {
+      "Value": "New Cydonia"
+    },
+    {
+      "Value": "L5 Anchorage"
+    }
+  ],
+  "Factions": [
+    {
+      "Value": "Axiom Consortium"
+    },
+    {
+      "Value": "Outer Belt Union"
+    },
+    {
+      "Value": "Sagan Institute"
+    }
+  ],
+  "DialogueOpeners": {
+    "default": [
+      {
+        "Value": "{npc}: Contract available. Low risk, acceptable pay."
+      },
+      {
+        "Value": "{npc}: Transmission received\u2014are you accepting jobs?"
+      }
+    ],
+    "corporate": [
+      {
+        "Value": "{npc}: Compliance green. We require a contractor immediately."
+      }
+    ]
+  },
+  "Tokens": {
+    "currency": "Credits",
+    "ship": "courier",
+    "artifact": "xeno sample"
+  }
+}

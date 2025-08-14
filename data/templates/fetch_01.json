@@ -1,0 +1,17 @@
+{
+  "Id": "fetch_01",
+  "TitlePattern": "{verb} {target} in {location}",
+  "Verbs": [ {"Value": "retrieve"}, {"Value": "secure"}, {"Value": "recover", "Weight": 2 } ],
+  "Objectives": [
+    {
+      "Type": "fetch",
+      "Targets": [ {"Value": "ancient relic"}, {"Value": "apothecary herbs"}, {"Value": "lost maps"} ],
+      "Locations": [ {"Value": "the Forgotten Caves"}, {"Value": "Oakmere Market"} ],
+      "MinCount": 1,
+      "MaxCount": 3
+    }
+  ],
+  "Rewards": [ {"Value": "50 {currency}"}, {"Value": "rare potion"} ],
+  "DialogueStyle": "default",
+  "Weight": 3
+}

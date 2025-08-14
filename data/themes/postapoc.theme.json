@@ -1,0 +1,56 @@
+{
+  "Id": "postapoc",
+  "Name": "Post\u2011Apocalyptic",
+  "NpcNames": [
+    {
+      "Value": "Rook"
+    },
+    {
+      "Value": "Ash"
+    },
+    {
+      "Value": "Maggie"
+    }
+  ],
+  "TownNames": [
+    {
+      "Value": "The Sink"
+    },
+    {
+      "Value": "Dustwatch"
+    },
+    {
+      "Value": "Greenline"
+    }
+  ],
+  "Factions": [
+    {
+      "Value": "Highway Seraphs"
+    },
+    {
+      "Value": "Rust Cartel"
+    },
+    {
+      "Value": "Wardens"
+    }
+  ],
+  "DialogueOpeners": {
+    "default": [
+      {
+        "Value": "{npc}: You look like you can handle yourself."
+      },
+      {
+        "Value": "{npc}: Got a job. Pay's in rations."
+      }
+    ],
+    "warlord": [
+      {
+        "Value": "{npc}: Bring results. Or don't come back."
+      }
+    ]
+  },
+  "Tokens": {
+    "currency": "Rations",
+    "fuel": "gas siphon"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "Id": "fantasy",
+  "Name": "High Fantasy",
+  "NpcNames": [
+    {
+      "Value": "Eldric"
+    },
+    {
+      "Value": "Mira"
+    },
+    {
+      "Value": "Thorne"
+    }
+  ],
+  "TownNames": [
+    {
+      "Value": "Ravenhold"
+    },
+    {
+      "Value": "Oakmere"
+    },
+    {
+      "Value": "Stonegate"
+    }
+  ],
+  "Factions": [
+    {
+      "Value": "Guild of Lanterns"
+    },
+    {
+      "Value": "The Ember Court"
+    }
+  ],
+  "DialogueOpeners": {
+    "default": [
+      {
+        "Value": "{npc}: I have a task, if you're willing."
+      },
+      {
+        "Value": "{npc}: You look capable. Interested in work?"
+      }
+    ],
+    "noble": [
+      {
+        "Value": "{npc}: By decree of the court, I request your aid."
+      }
+    ]
+  },
+  "Tokens": {
+    "currency": "Gold"
+  }
+}
